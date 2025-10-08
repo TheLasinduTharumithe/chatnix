@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="52cef171-f748-4496-9c0c-312a3af77e7d" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/developer-collab/.env.local" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.env.local" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/build-manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/build-manifest.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/.rscinfo" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/.rscinfo" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development-fallback/0.pack.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development-fallback/index.pack.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development-fallback/index.pack.gz.old" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/0.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/0.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/1.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/1.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/10.pack.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/11.pack.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/12.pack.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/2.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/2.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/2.pack.gz_" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/3.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/3.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/4.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/4.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/5.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/5.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/6.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/6.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/7.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/7.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/8.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/8.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/9.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/9.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/index.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/index.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/index.pack.gz.old" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/client-development/index.pack.gz.old" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/0.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/0.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/0.pack.gz_" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/1.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/1.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/1.pack.gz_" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/10.pack.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/11.pack.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/12.pack.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/13.pack.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/14.pack.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/15.pack.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/16.pack.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/17.pack.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/2.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/2.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/2.pack.gz_" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/3.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/3.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/4.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/4.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/5.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/5.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/6.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/6.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/7.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/7.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/8.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/8.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/9.pack.gz" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/index.pack.gz" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/index.pack.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/index.pack.gz.old" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/index.pack.gz.old" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/cache/webpack/server-development/index.pack.gz_" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/prerender-manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/prerender-manifest.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/server/middleware-build-manifest.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/server/middleware-build-manifest.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/server/pages-manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/server/pages-manifest.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/server/pages/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/server/pages/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/server/pages/login.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/server/pages/login.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/server/pages/rooms.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/server/pages/signup.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/server/vendor-chunks/@swc.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/server/vendor-chunks/@swc.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/server/vendor-chunks/next.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/server/vendor-chunks/next.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/chunks/_pages-dir-browser_node_modules_next_dist_pages__app_js.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/static/chunks/_pages-dir-browser_node_modules_next_dist_pages__app_js.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/chunks/_pages-dir-browser_node_modules_next_dist_pages__error_js.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/static/chunks/_pages-dir-browser_node_modules_next_dist_pages__error_js.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/chunks/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/static/chunks/main.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/chunks/pages/_app.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/static/chunks/pages/_app.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/chunks/pages/_error.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/static/chunks/pages/_error.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/chunks/pages/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/static/chunks/pages/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/chunks/pages/login.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/static/chunks/pages/login.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/chunks/pages/rooms.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/chunks/pages/signup.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/chunks/react-refresh.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/static/chunks/react-refresh.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/chunks/webpack.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/static/chunks/webpack.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/development/_buildManifest.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/static/development/_buildManifest.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/webpack/6a8719cb943614d9.webpack.hot-update.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/webpack/74765a60fd103c10.webpack.hot-update.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/webpack/7b49a70f2e8acf4c.webpack.hot-update.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/webpack/857953f07d75b738.webpack.hot-update.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/webpack/8c81b3df54e74df5.webpack.hot-update.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/webpack/93231496f0379221.webpack.hot-update.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/webpack/e931b51e3c8d7d66.webpack.hot-update.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/webpack/pages/login.857953f07d75b738.hot-update.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/webpack/webpack.6a8719cb943614d9.hot-update.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/webpack/webpack.74765a60fd103c10.hot-update.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/webpack/webpack.7b49a70f2e8acf4c.hot-update.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/webpack/webpack.857953f07d75b738.hot-update.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/webpack/webpack.8c81b3df54e74df5.hot-update.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/webpack/webpack.93231496f0379221.hot-update.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/static/webpack/webpack.e931b51e3c8d7d66.hot-update.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/.next/trace" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/.next/trace" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/developer-collab/lib/firebase.js" beforeDir="false" afterPath="$PROJECT_DIR$/developer-collab/lib/firebase.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/developer-collab" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="32GjxLPubt1Kfv65FXVLHWAG8SP" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.editor.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.firebase.js.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Program Files\\JetBrains\\WebStorm 2025.1.4.1\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-WS-251.27812.50" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="52cef171-f748-4496-9c0c-312a3af77e7d" name="Changes" comment="" />
+      <created>1757054049845</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757054049845</updated>
+      <workItem from="1757054051162" duration="5594000" />
+      <workItem from="1757059959936" duration="57000" />
+      <workItem from="1757081279888" duration="1489000" />
+      <workItem from="1757252043904" duration="27000" />
+      <workItem from="1759901542889" duration="291000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
